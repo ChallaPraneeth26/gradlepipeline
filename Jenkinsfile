@@ -15,17 +15,17 @@ pipeline {
 	 	
 	 	stage('Build') {
 	 		steps {
-	 			dir('mygradpipe') {
+	 			
 	 				sh 'gradle build'
-	 			}
+	 			
 	 		}
 	 	}
 	 	
 	 	stage('Run application') {
 	 		steps {
-	 			dir('mygradpipe') {
+	 			
 	 				sh 'gradle run'
-	 			}
+	 			
 	 		}
 	 	}
 	 	
